@@ -1,0 +1,11 @@
+[project]
+name = "layered-ini-merge"
+version = "0.1.0"
+description = "Merge layered INI configuration files with later-file overrides."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Paige Walsh" }]
+license = { text = "MIT" }
+dependencies = []
+[project.scripts]
+inimerge = "inimerge.cli:main"
